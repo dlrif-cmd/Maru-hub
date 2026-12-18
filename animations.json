@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "animations": [
+    {
+      "exercise": "butterfly",
+      "gender": "female",
+      "mode": "skin",
+      "view": "front",
+      "phases": {
+        "start": {
+          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/butterfly-start-white.gif",
+          "fps": 12,
+          "loop": false,
+          "order": "forward",
+          "hold": 0.5
+        },
+        "hold": {
+          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/butterfly-hold-white.gif",
+          "fps": 12,
+          "loop": true,
+          "order": "forward",
+          "hold": 0.5
+        },
+        "end": {
+          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/butterfly-end-white.gif",
+          "fps": 12,
+          "loop": false,
+          "order": "forward",
+          "hold": 0.5
+        }
+      }
+    }
+  ]
+}
