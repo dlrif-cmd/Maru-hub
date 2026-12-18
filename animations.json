@@ -58,35 +58,6 @@
           "hold": 0.5
         }
       }
-    },
-    {
-      "exercise": "deep-squat",
-      "gender": "female",
-      "mode": "skin",
-      "view": "front",
-      "phases": {
-        "start": {
-          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/deep-squat-start-white.gif",
-          "fps": 12,
-          "loop": false,
-          "order": "forward",
-          "hold": 0.5
-        },
-        "hold": {
-          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/deep-squat-hold-white.gif",
-          "fps": 12,
-          "loop": true,
-          "order": "forward",
-          "hold": 0.5
-        },
-        "end": {
-          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/deep-squat-end-white.gif",
-          "fps": 12,
-          "loop": false,
-          "order": "forward",
-          "hold": 0.5
-        }
-      }
     }
   ]
 }
