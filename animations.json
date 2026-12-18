@@ -29,6 +29,35 @@
           "hold": 0.5
         }
       }
+    },
+    {
+      "exercise": "seated-twist",
+      "gender": "female",
+      "mode": "skin",
+      "view": "front",
+      "phases": {
+        "start": {
+          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/seated-twist-start-white.gif",
+          "fps": 12,
+          "loop": false,
+          "order": "forward",
+          "hold": 0.5
+        },
+        "hold": {
+          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/seated-twist-hold-white.gif",
+          "fps": 12,
+          "loop": true,
+          "order": "forward",
+          "hold": 0.5
+        },
+        "end": {
+          "url": "https://raw.githubusercontent.com/dlrif-cmd/Maru-hub/main/seated-twist-end-white.gif",
+          "fps": 12,
+          "loop": false,
+          "order": "forward",
+          "hold": 0.5
+        }
+      }
     }
   ]
 }
